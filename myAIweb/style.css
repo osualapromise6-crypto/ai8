@@ -1,0 +1,7 @@
+body { font-family: Arial; max-width: 600px; margin: auto; padding: 20px; }
+#chat { border: 1px solid #ccc; padding: 10px; height: 400px; overflow-y: scroll; margin-bottom: 10px; }
+.message { margin: 5px 0; padding: 5px 10px; border-radius: 5px; }
+.user { background-color: #d0ebff; text-align: right; }
+.ai { background-color: #d3ffd3; text-align: left; }
+input { width: 75%; padding: 10px; }
+button { padding: 10px; }
